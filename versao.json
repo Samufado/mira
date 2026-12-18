@@ -1,0 +1,6 @@
+{
+    "versao":  "1.1.35",
+    "url":  "https://raw.githubusercontent.com/Samufado/mira/main/Mira.exe?v=1.1.35",
+    "sha256":  "49ECE538D4BCD3C71E60EE34B4623C121C3E87B1DBB17C43DF8669B850C4B70D",
+    "novidades":  "Corrige o erro ao abrir a Mira de novo enquanto a tela da key está aberta"
+}
